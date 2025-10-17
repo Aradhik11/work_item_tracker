@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  work-item-tracker:
+    build: .
+    ports:
+      - "3001:3001"
+    environment:
+      - NODE_ENV=production
+    restart: unless-stopped
+
+  # Future services can be added here
+  # work-item-service:
+  #   build: ./services/work-items
+  #   ports:
+  #     - "3002:3002"
